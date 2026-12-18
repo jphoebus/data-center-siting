@@ -8,7 +8,7 @@ How Pennsylvania, Virginia, Ohio, Maryland and Georgia decide where data centers
 
 - **Each state puts its decision points in a different place.** Pennsylvania and Maryland tie state review to local approval: under executive orders in both states, projects that don't commit to the state's standards wait for local approvals before state review proceeds. Ohio lets a state board's certificate for an on-site power plant replace local review, and township voters can petition to overturn a rezoning. Virginia requires a site and sound assessment for facilities of 100 MW or more before local approval. Georgia sends large projects through a regional review that takes comment but does not decide. In Maryland, several counties have paused data center development.
 - **Missed deadlines mean different things.** In Pennsylvania, a municipality that misses its decision deadline deems the project approved. In Virginia, only the planning commission's recommendation is deemed approval; the statute sets no consequence when the governing body misses its 12-month deadline.
-- **Large-load electricity tariffs are at different stages:** in effect in Georgia (January 2025, over 100 MW) and Ohio (July 2025, 25 MW and up); Virginia's takes effect Jan. 1, 2027; Maryland's are under PSC review; Pennsylvania's is a tentative order with final action targeted for Jan. 28, 2027.
+- **Large-load electricity tariffs are at different stages:** in effect in Georgia (January 2025, over 100 MW) and Ohio (July 2025, 25 MW and up); Virginia's takes effect Jan. 1, 2027; Maryland's are under PSC review; Pennsylvania's model tariff became final on May 12, 2026, and each utility adopts it through its own tariff filing.
 
 ## How to read this
 
